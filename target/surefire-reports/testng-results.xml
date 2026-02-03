@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="18" passed="18" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-03T11:34:49 MSK" name="Default Suite" finished-at="2026-02-03T11:36:09 MSK" duration-ms="80202">
+    <groups>
+    </groups>
+    <test started-at="2026-02-03T11:34:49 MSK" name="Lab1416" finished-at="2026-02-03T11:36:09 MSK" duration-ms="80202">
+      <class name="tests.TextBoxTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:17 MSK" name="setUp" finished-at="2026-02-03T11:35:18 MSK" duration-ms="813" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:18 MSK" name="setUpTest" finished-at="2026-02-03T11:35:19 MSK" duration-ms="840" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldDisplayEmailInputOnPageLoad()[pri:1, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:19 MSK" name="shouldDisplayEmailInputOnPageLoad" description="Should display contact form on page load" finished-at="2026-02-03T11:35:19 MSK" duration-ms="735" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldDisplayEmailInputOnPageLoad -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:19 MSK" name="tearDown" finished-at="2026-02-03T11:35:20 MSK" duration-ms="203" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldDisplayEmailInputOnPageLoad status=SUCCESS method=TextBoxTest.shouldDisplayEmailInputOnPageLoad()[pri:1, instance:tests.TextBoxTest@791f145a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:20 MSK" name="setUp" finished-at="2026-02-03T11:35:20 MSK" duration-ms="853" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:20 MSK" name="setUpTest" finished-at="2026-02-03T11:35:22 MSK" duration-ms="1368" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldSubmitValidDataSuccessfully()[pri:2, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:22 MSK" name="shouldSubmitValidDataSuccessfully" description="Should submit valid contact data successfully" finished-at="2026-02-03T11:35:25 MSK" duration-ms="3008" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldSubmitValidDataSuccessfully -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:25 MSK" name="tearDown" finished-at="2026-02-03T11:35:25 MSK" duration-ms="209" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldSubmitValidDataSuccessfully status=SUCCESS method=TextBoxTest.shouldSubmitValidDataSuccessfully()[pri:2, instance:tests.TextBoxTest@791f145a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:25 MSK" name="setUp" finished-at="2026-02-03T11:35:27 MSK" duration-ms="1581" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:27 MSK" name="setUpTest" finished-at="2026-02-03T11:35:28 MSK" duration-ms="1016" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldHandleInvalidEmail()[pri:3, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:28 MSK" name="shouldHandleInvalidEmail" description="Should handle invalid email format" finished-at="2026-02-03T11:35:31 MSK" duration-ms="2969" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldHandleInvalidEmail -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:31 MSK" name="tearDown" finished-at="2026-02-03T11:35:31 MSK" duration-ms="305" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldHandleInvalidEmail status=SUCCESS method=TextBoxTest.shouldHandleInvalidEmail()[pri:3, instance:tests.TextBoxTest@791f145a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:31 MSK" name="setUp" finished-at="2026-02-03T11:35:32 MSK" duration-ms="762" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:32 MSK" name="setUpTest" finished-at="2026-02-03T11:35:33 MSK" duration-ms="974" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldSubmitWithoutOptionalFields()[pri:4, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:33 MSK" name="shouldSubmitWithoutOptionalFields" description="Should submit contact form without subject" finished-at="2026-02-03T11:35:36 MSK" duration-ms="3270" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldSubmitWithoutOptionalFields -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:36 MSK" name="tearDown" finished-at="2026-02-03T11:35:36 MSK" duration-ms="289" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldSubmitWithoutOptionalFields status=SUCCESS method=TextBoxTest.shouldSubmitWithoutOptionalFields()[pri:4, instance:tests.TextBoxTest@791f145a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:36 MSK" name="setUp" finished-at="2026-02-03T11:35:38 MSK" duration-ms="1683" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:38 MSK" name="setUpTest" finished-at="2026-02-03T11:35:39 MSK" duration-ms="1080" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldHandleLongText()[pri:5, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:39 MSK" name="shouldHandleLongText" description="Should handle long text in message field" finished-at="2026-02-03T11:35:42 MSK" duration-ms="2662" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldHandleLongText -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:42 MSK" name="tearDown" finished-at="2026-02-03T11:35:42 MSK" duration-ms="216" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldHandleLongText status=SUCCESS method=TextBoxTest.shouldHandleLongText()[pri:5, instance:tests.TextBoxTest@791f145a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:42 MSK" name="setUp" finished-at="2026-02-03T11:35:43 MSK" duration-ms="741" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:43 MSK" name="setUpTest" finished-at="2026-02-03T11:35:44 MSK" duration-ms="885" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldHandleSpecialCharacters()[pri:6, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:44 MSK" name="shouldHandleSpecialCharacters" description="Should handle special characters in contact form" finished-at="2026-02-03T11:35:46 MSK" duration-ms="2289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldHandleSpecialCharacters -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TextBoxTest@791f145a]" started-at="2026-02-03T11:35:46 MSK" name="tearDown" finished-at="2026-02-03T11:35:46 MSK" duration-ms="224" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldHandleSpecialCharacters status=SUCCESS method=TextBoxTest.shouldHandleSpecialCharacters()[pri:6, instance:tests.TextBoxTest@791f145a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.TextBoxTest -->
+      <class name="tests.FramesTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:35:46 MSK" name="setUp" finished-at="2026-02-03T11:35:47 MSK" duration-ms="828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:35:47 MSK" name="setUpTest" finished-at="2026-02-03T11:35:48 MSK" duration-ms="1067" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldFrame1And2HaveSameHeading()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:35:48 MSK" name="shouldFrame1And2HaveSameHeading" description="Should display product categories on home page" finished-at="2026-02-03T11:35:48 MSK" duration-ms="473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldFrame1And2HaveSameHeading -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:35:48 MSK" name="tearDown" finished-at="2026-02-03T11:35:49 MSK" duration-ms="356" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldFrame1And2HaveSameHeading status=SUCCESS method=FramesTest.shouldFrame1And2HaveSameHeading()[pri:0, instance:tests.FramesTest@38cee291] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:35:49 MSK" name="setUp" finished-at="2026-02-03T11:35:50 MSK" duration-ms="811" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:35:50 MSK" name="setUpTest" finished-at="2026-02-03T11:35:51 MSK" duration-ms="1066" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldFrame1BePresent()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:35:51 MSK" name="shouldFrame1BePresent" description="Should navigate to category" finished-at="2026-02-03T11:35:52 MSK" duration-ms="1203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldFrame1BePresent -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:35:52 MSK" name="tearDown" finished-at="2026-02-03T11:35:52 MSK" duration-ms="281" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldFrame1BePresent status=SUCCESS method=FramesTest.shouldFrame1BePresent()[pri:0, instance:tests.FramesTest@38cee291] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:35:52 MSK" name="setUp" finished-at="2026-02-03T11:35:53 MSK" duration-ms="813" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:35:53 MSK" name="setUpTest" finished-at="2026-02-03T11:35:54 MSK" duration-ms="866" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldGetFrame1Heading()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:35:54 MSK" name="shouldGetFrame1Heading" description="Should display page title" finished-at="2026-02-03T11:35:55 MSK" duration-ms="832" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldGetFrame1Heading -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:35:55 MSK" name="tearDown" finished-at="2026-02-03T11:35:55 MSK" duration-ms="316" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldGetFrame1Heading status=SUCCESS method=FramesTest.shouldGetFrame1Heading()[pri:0, instance:tests.FramesTest@38cee291] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:35:55 MSK" name="setUp" finished-at="2026-02-03T11:35:56 MSK" duration-ms="1180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:35:56 MSK" name="setUpTest" finished-at="2026-02-03T11:35:57 MSK" duration-ms="1159" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldGetFrame2Heading()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:35:57 MSK" name="shouldGetFrame2Heading" description="Should get product name" finished-at="2026-02-03T11:36:00 MSK" duration-ms="2136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldGetFrame2Heading -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:36:00 MSK" name="tearDown" finished-at="2026-02-03T11:36:00 MSK" duration-ms="210" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldGetFrame2Heading status=SUCCESS method=FramesTest.shouldGetFrame2Heading()[pri:0, instance:tests.FramesTest@38cee291] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:36:00 MSK" name="setUp" finished-at="2026-02-03T11:36:01 MSK" duration-ms="967" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:36:01 MSK" name="setUpTest" finished-at="2026-02-03T11:36:02 MSK" duration-ms="1000" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldGetFrameSize()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:36:02 MSK" name="shouldGetFrameSize" description="Should display product details when product selected" finished-at="2026-02-03T11:36:04 MSK" duration-ms="2036" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldGetFrameSize -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:36:04 MSK" name="tearDown" finished-at="2026-02-03T11:36:04 MSK" duration-ms="260" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldGetFrameSize status=SUCCESS method=FramesTest.shouldGetFrameSize()[pri:0, instance:tests.FramesTest@38cee291] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:36:04 MSK" name="setUp" finished-at="2026-02-03T11:36:05 MSK" duration-ms="1027" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:36:05 MSK" name="setUpTest" finished-at="2026-02-03T11:36:06 MSK" duration-ms="1341" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldSwitchBackToDefaultContent()[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:36:06 MSK" name="shouldSwitchBackToDefaultContent" description="Should get product information" finished-at="2026-02-03T11:36:09 MSK" duration-ms="2459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldSwitchBackToDefaultContent -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.FramesTest@38cee291]" started-at="2026-02-03T11:36:09 MSK" name="tearDown" finished-at="2026-02-03T11:36:09 MSK" duration-ms="198" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldSwitchBackToDefaultContent status=SUCCESS method=FramesTest.shouldSwitchBackToDefaultContent()[pri:0, instance:tests.FramesTest@38cee291] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.FramesTest -->
+      <class name="tests.AlertsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:34:49 MSK" name="setUp" finished-at="2026-02-03T11:34:52 MSK" duration-ms="2591" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:34:52 MSK" name="setUpTest" finished-at="2026-02-03T11:34:52 MSK" duration-ms="745" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldAcceptConfirm()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:34:52 MSK" name="shouldAcceptConfirm" description="Should accept confirmation" finished-at="2026-02-03T11:34:55 MSK" duration-ms="2878" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldAcceptConfirm -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:34:55 MSK" name="tearDown" finished-at="2026-02-03T11:34:56 MSK" duration-ms="261" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldAcceptConfirm status=SUCCESS method=AlertsTest.shouldAcceptConfirm()[pri:0, instance:tests.AlertsTest@36916eb0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:34:56 MSK" name="setUp" finished-at="2026-02-03T11:34:56 MSK" duration-ms="787" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:34:56 MSK" name="setUpTest" finished-at="2026-02-03T11:34:57 MSK" duration-ms="784" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldAcceptPromptWithNumbers()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:34:57 MSK" name="shouldAcceptPromptWithNumbers" description="Should handle prompt with numbers" finished-at="2026-02-03T11:34:59 MSK" duration-ms="1834" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldAcceptPromptWithNumbers -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:34:59 MSK" name="tearDown" finished-at="2026-02-03T11:34:59 MSK" duration-ms="207" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldAcceptPromptWithNumbers status=SUCCESS method=AlertsTest.shouldAcceptPromptWithNumbers()[pri:0, instance:tests.AlertsTest@36916eb0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:34:59 MSK" name="setUp" finished-at="2026-02-03T11:35:00 MSK" duration-ms="771" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:35:00 MSK" name="setUpTest" finished-at="2026-02-03T11:35:01 MSK" duration-ms="859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldAcceptPromptWithText()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:35:01 MSK" name="shouldAcceptPromptWithText" description="Should handle prompt with text" finished-at="2026-02-03T11:35:02 MSK" duration-ms="1683" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldAcceptPromptWithText -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:35:02 MSK" name="tearDown" finished-at="2026-02-03T11:35:03 MSK" duration-ms="201" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldAcceptPromptWithText status=SUCCESS method=AlertsTest.shouldAcceptPromptWithText()[pri:0, instance:tests.AlertsTest@36916eb0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:35:03 MSK" name="setUp" finished-at="2026-02-03T11:35:04 MSK" duration-ms="875" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:35:04 MSK" name="setUpTest" finished-at="2026-02-03T11:35:05 MSK" duration-ms="948" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldAcceptSimpleAlert()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:35:05 MSK" name="shouldAcceptSimpleAlert" description="Should accept simple alert" finished-at="2026-02-03T11:35:08 MSK" duration-ms="3003" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldAcceptSimpleAlert -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:35:08 MSK" name="tearDown" finished-at="2026-02-03T11:35:08 MSK" duration-ms="221" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldAcceptSimpleAlert status=SUCCESS method=AlertsTest.shouldAcceptSimpleAlert()[pri:0, instance:tests.AlertsTest@36916eb0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:35:08 MSK" name="setUp" finished-at="2026-02-03T11:35:09 MSK" duration-ms="938" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:35:09 MSK" name="setUpTest" finished-at="2026-02-03T11:35:10 MSK" duration-ms="839" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldDismissPrompt()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:35:10 MSK" name="shouldDismissPrompt" description="Should dismiss prompt" finished-at="2026-02-03T11:35:12 MSK" duration-ms="2777" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldDismissPrompt -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:35:12 MSK" name="tearDown" finished-at="2026-02-03T11:35:13 MSK" duration-ms="229" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldDismissPrompt status=SUCCESS method=AlertsTest.shouldDismissPrompt()[pri:0, instance:tests.AlertsTest@36916eb0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:35:13 MSK" name="setUp" finished-at="2026-02-03T11:35:13 MSK" duration-ms="815" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:35:13 MSK" name="setUpTest" finished-at="2026-02-03T11:35:14 MSK" duration-ms="1086" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="shouldHandleSpecialCharactersInAlert()[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:35:14 MSK" name="shouldHandleSpecialCharactersInAlert" description="Should handle special characters in alert" finished-at="2026-02-03T11:35:17 MSK" duration-ms="2217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shouldHandleSpecialCharactersInAlert -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.AlertsTest@36916eb0]" started-at="2026-02-03T11:35:17 MSK" name="tearDown" finished-at="2026-02-03T11:35:17 MSK" duration-ms="243" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=shouldHandleSpecialCharactersInAlert status=SUCCESS method=AlertsTest.shouldHandleSpecialCharactersInAlert()[pri:0, instance:tests.AlertsTest@36916eb0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.AlertsTest -->
+    </test> <!-- Lab1416 -->
+  </suite> <!-- Default Suite -->
+</testng-results>
