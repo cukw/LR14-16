@@ -1,0 +1,170 @@
+<html>
+<head>
+<title>TestNG:  Lab1416</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Lab1416</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>18/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Feb 03 11:34:49 MSK 2026</td>
+</tr>
+<tr><td>Total time:</td><td>80 seconds (80202 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.AlertsTest.shouldAcceptPromptWithText()'><b>shouldAcceptPromptWithText</b><br>Test class: tests.AlertsTest<br>Test method: Should handle prompt with text</td>
+<td></td>
+<td>1</td>
+<td>tests.AlertsTest@36916eb0</td></tr>
+<tr>
+<td title='tests.FramesTest.shouldGetFrame2Heading()'><b>shouldGetFrame2Heading</b><br>Test class: tests.FramesTest<br>Test method: Should get product name</td>
+<td></td>
+<td>2</td>
+<td>tests.FramesTest@38cee291</td></tr>
+<tr>
+<td title='tests.FramesTest.shouldSwitchBackToDefaultContent()'><b>shouldSwitchBackToDefaultContent</b><br>Test class: tests.FramesTest<br>Test method: Should get product information</td>
+<td></td>
+<td>2</td>
+<td>tests.FramesTest@38cee291</td></tr>
+<tr>
+<td title='tests.TextBoxTest.shouldSubmitWithoutOptionalFields()'><b>shouldSubmitWithoutOptionalFields</b><br>Test class: tests.TextBoxTest<br>Test method: Should submit contact form without subject</td>
+<td></td>
+<td>3</td>
+<td>tests.TextBoxTest@791f145a</td></tr>
+<tr>
+<td title='tests.AlertsTest.shouldAcceptConfirm()'><b>shouldAcceptConfirm</b><br>Test class: tests.AlertsTest<br>Test method: Should accept confirmation</td>
+<td></td>
+<td>2</td>
+<td>tests.AlertsTest@36916eb0</td></tr>
+<tr>
+<td title='tests.AlertsTest.shouldAcceptSimpleAlert()'><b>shouldAcceptSimpleAlert</b><br>Test class: tests.AlertsTest<br>Test method: Should accept simple alert</td>
+<td></td>
+<td>3</td>
+<td>tests.AlertsTest@36916eb0</td></tr>
+<tr>
+<td title='tests.AlertsTest.shouldHandleSpecialCharactersInAlert()'><b>shouldHandleSpecialCharactersInAlert</b><br>Test class: tests.AlertsTest<br>Test method: Should handle special characters in alert</td>
+<td></td>
+<td>2</td>
+<td>tests.AlertsTest@36916eb0</td></tr>
+<tr>
+<td title='tests.TextBoxTest.shouldHandleSpecialCharacters()'><b>shouldHandleSpecialCharacters</b><br>Test class: tests.TextBoxTest<br>Test method: Should handle special characters in contact form</td>
+<td></td>
+<td>2</td>
+<td>tests.TextBoxTest@791f145a</td></tr>
+<tr>
+<td title='tests.FramesTest.shouldFrame1BePresent()'><b>shouldFrame1BePresent</b><br>Test class: tests.FramesTest<br>Test method: Should navigate to category</td>
+<td></td>
+<td>1</td>
+<td>tests.FramesTest@38cee291</td></tr>
+<tr>
+<td title='tests.FramesTest.shouldFrame1And2HaveSameHeading()'><b>shouldFrame1And2HaveSameHeading</b><br>Test class: tests.FramesTest<br>Test method: Should display product categories on home page</td>
+<td></td>
+<td>0</td>
+<td>tests.FramesTest@38cee291</td></tr>
+<tr>
+<td title='tests.TextBoxTest.shouldHandleLongText()'><b>shouldHandleLongText</b><br>Test class: tests.TextBoxTest<br>Test method: Should handle long text in message field</td>
+<td></td>
+<td>2</td>
+<td>tests.TextBoxTest@791f145a</td></tr>
+<tr>
+<td title='tests.FramesTest.shouldGetFrame1Heading()'><b>shouldGetFrame1Heading</b><br>Test class: tests.FramesTest<br>Test method: Should display page title</td>
+<td></td>
+<td>0</td>
+<td>tests.FramesTest@38cee291</td></tr>
+<tr>
+<td title='tests.TextBoxTest.shouldHandleInvalidEmail()'><b>shouldHandleInvalidEmail</b><br>Test class: tests.TextBoxTest<br>Test method: Should handle invalid email format</td>
+<td></td>
+<td>2</td>
+<td>tests.TextBoxTest@791f145a</td></tr>
+<tr>
+<td title='tests.TextBoxTest.shouldDisplayEmailInputOnPageLoad()'><b>shouldDisplayEmailInputOnPageLoad</b><br>Test class: tests.TextBoxTest<br>Test method: Should display contact form on page load</td>
+<td></td>
+<td>0</td>
+<td>tests.TextBoxTest@791f145a</td></tr>
+<tr>
+<td title='tests.AlertsTest.shouldDismissPrompt()'><b>shouldDismissPrompt</b><br>Test class: tests.AlertsTest<br>Test method: Should dismiss prompt</td>
+<td></td>
+<td>2</td>
+<td>tests.AlertsTest@36916eb0</td></tr>
+<tr>
+<td title='tests.AlertsTest.shouldAcceptPromptWithNumbers()'><b>shouldAcceptPromptWithNumbers</b><br>Test class: tests.AlertsTest<br>Test method: Should handle prompt with numbers</td>
+<td></td>
+<td>1</td>
+<td>tests.AlertsTest@36916eb0</td></tr>
+<tr>
+<td title='tests.TextBoxTest.shouldSubmitValidDataSuccessfully()'><b>shouldSubmitValidDataSuccessfully</b><br>Test class: tests.TextBoxTest<br>Test method: Should submit valid contact data successfully</td>
+<td></td>
+<td>3</td>
+<td>tests.TextBoxTest@791f145a</td></tr>
+<tr>
+<td title='tests.FramesTest.shouldGetFrameSize()'><b>shouldGetFrameSize</b><br>Test class: tests.FramesTest<br>Test method: Should display product details when product selected</td>
+<td></td>
+<td>2</td>
+<td>tests.FramesTest@38cee291</td></tr>
+</table><p>
+</body>
+</html>

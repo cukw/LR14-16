@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Default Suite" parallel="false">
+    <test name="Lab1416" verbose="2">
+        <classes>
+            <class name="tests.AlertsTest"/>
+            <class name="tests.TextBoxTest"/>
+            <class name="tests.FramesTest"/>
+        </classes>
+    </test>
+</suite>

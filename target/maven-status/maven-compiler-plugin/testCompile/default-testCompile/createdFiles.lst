@@ -1,0 +1,5 @@
+tests\BaseTest.class
+utils\AllureAttachments.class
+tests\AlertsTest.class
+tests\TextBoxTest.class
+tests\FramesTest.class
